@@ -52,13 +52,13 @@ export const empresa = {
     'desenvolvimento de novas oportunidades por meio da tecnologia.',
 
   contato: {
-    email: '',
-    telefone: '',
+    email: 'contato@nextagecorporation.com.br',
+    telefone: '(86) 99999-2026',
     endereco: {
-      logradouro: '',
+      logradouro: 'Rua da Tecnologia, 150',
       complemento: '',
-      bairro: '',
-      cidadeEstado: '',
+      bairro: 'Centro',
+      cidadeEstado: 'Piripiri, PI',
       cep: '',
     },
   },

@@ -1,9 +1,11 @@
+
 :root {
   --cor-primaria: #0d1520;
   --cor-secundaria: #0058ec;
   --cor-destaque: #008ff7;
   --cor-fundo: #ffffff;
   --cor-fundo-alt: #f8fafc;
+  --cor-cartao: #f1f7ff;
   --cor-texto: #334155;
   --cor-texto-secundario: #64748b;
   --cor-texto-invertido: #ffffff;
@@ -50,7 +52,9 @@ main {
   flex: 1;
 }
 
-h1, h2, h3 {
+h1,
+h2,
+h3 {
   color: var(--cor-primaria);
   line-height: 1.2;
   margin-bottom: 1rem;
@@ -99,4 +103,36 @@ a:hover {
 .btn:hover {
   background-color: var(--cor-primaria);
   text-decoration: none;
+}
+
+/* Cartões dos valores da página Sobre */
+
+.grid-valores {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 2rem;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  align-items: stretch;
+}
+
+.grid-valores > * {
+  width: 100%;
+  min-width: 0;
+}
+
+/* Cartões com azul bem claro */
+
+.grid-valores > *,
+.grid-missao-visao > * {
+  background-color: var(--cor-cartao);
+}
+
+/* No celular, os cartões ficam em uma coluna */
+
+@media (max-width: 600px) {
+  .grid-valores {
+    grid-template-columns: 1fr !important;
+  }
 }
