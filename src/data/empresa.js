@@ -64,35 +64,49 @@ export const empresa = {
   },
 
   
+
 equipe: [
   {
     nome: 'Akiles',
-    cargo: 'Integrante',
-    descricao: 'Perfil profissional em atualização.',
+    cargo: 'CEO e Desenvolvedor de Software',
+    descricao:
+      'Lidera a empresa e desenvolve soluções tecnológicas, ' +
+      'transformando ideias em projetos e direcionando ' +
+      'o crescimento da Nextage.',
     foto: '/images/akiles.jpg',
     alt: 'Foto de Akiles',
   },
   {
-    nome: 'Clarke',
-    cargo: 'Integrante',
-    descricao: 'Perfil profissional em atualização.',
+    nome: 'Clarke Griffin',
+    cargo: 'Analista de Tecnologia',
+    descricao:
+      'Atua na área tecnológica, contribuindo com soluções, ' +
+      'melhorias de sistemas e suporte ao desenvolvimento ' +
+      'dos projetos da empresa.',
     foto: '/images/clarke.jpg',
     alt: 'Foto de Clarke',
   },
   {
-    nome: 'Walter',
-    cargo: 'Integrante',
-    descricao: 'Perfil profissional em atualização.',
+    nome: 'Walter White',
+    cargo: 'Gestor de Projetos',
+    descricao:
+      'Auxilia no planejamento, organização e acompanhamento ' +
+      'de projetos, colaborando com as atividades ' +
+      'e objetivos da equipe.',
     foto: '/images/walter.jpg',
     alt: 'Foto de Walter',
   },
   {
     nome: 'Lula',
-    cargo: 'Integrante',
-    descricao: 'Perfil profissional em atualização.',
+    cargo: 'Gestor Financeiro',
+    descricao:
+      'Cuida da organização financeira, do controle de recursos ' +
+      'e do acompanhamento das finanças, contribuindo ' +
+      'para o crescimento da Nextage.',
     foto: '/images/lula.jpg',
     alt: 'Foto de Lula',
   },
 ],
+
 
 };
