@@ -37,8 +37,8 @@ import { empresa } from '../data/empresa.js';
           <h2>Nossa Sede</h2>
 
           <address>
-            {empresa.contato.endereco.logradouro}<br />
-            {empresa.contato.endereco.bairro}<br />
+            {empresa.contato.endereco.logradouro}
+            {empresa.contato.endereco.bairro}<br>
             {empresa.contato.endereco.cidadeEstado}
             {empresa.contato.endereco.cep && (
               <>
@@ -53,7 +53,7 @@ import { empresa } from '../data/empresa.js';
           <h2>Canais Digitais</h2>
 
           <p>
-            <strong>E-mail:</strong>
+            <strong>E-mail: </strong>
             <a href={`mailto:${empresa.contato.email}`}>
               {empresa.contato.email}
             </a>
@@ -91,6 +91,7 @@ import { empresa } from '../data/empresa.js';
     margin: 0 auto 2rem;
     overflow: hidden;
     border-radius: 16px;
+    border: 2px solid #e2e8f0;
   }
 
   .fachada-contato img {

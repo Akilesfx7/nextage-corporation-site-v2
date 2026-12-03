@@ -3,8 +3,8 @@
   --cor-primaria: #00347c;
   --cor-secundaria: #0058ec;
   --cor-destaque: #008ff7;
-  --cor-fundo: #ffffff;
-  --cor-fundo-alt: #f8fafc;
+  --cor-fundo: #f8f8f8;
+  --cor-fundo-alt: #f8f8f8;
   --cor-cartao: #f1f7ff;
   --cor-texto: #334155;
   --cor-texto-secundario: #64748b;
@@ -101,8 +101,9 @@ a:hover {
 }
 
 .btn:hover {
-  background-color: var(--cor-primaria);
+  background-color: #008ff7;
   text-decoration: none;
+
 }
 
 /* Cartões dos valores da página Sobre */
