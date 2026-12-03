@@ -11,6 +11,8 @@ import { empresa } from '../data/empresa.js';
 >
   <section class="secao">
     <div class="container">
+
+      <!-- Cabeçalho -->
       <div class="cabecalho-secao">
         <h1>Fale Conosco</h1>
         <p>
@@ -19,7 +21,18 @@ import { empresa } from '../data/empresa.js';
         </p>
       </div>
 
+      <!-- Imagem ocupando a largura dos dois cartões -->
+      <div class="fachada-contato">
+        <img
+          src="/images/nextage-fachada.png"
+          alt="Fachada da sede da Nextage Corporation"
+          loading="lazy"
+        />
+      </div>
+
+      <!-- Cartões de contato -->
       <div class="grid-contato">
+
         <Cartao>
           <h2>Nossa Sede</h2>
 
@@ -48,27 +61,23 @@ import { empresa } from '../data/empresa.js';
 
           <p>
             <strong>Telefone:</strong>
-            <a href={`tel:${empresa.contato.telefone.replace(/[^0-9+]/g, '')}`}>
+            <a
+              href={`tel:${empresa.contato.telefone.replace(/[^0-9+]/g, '')}`}
+            >
               {empresa.contato.telefone}
             </a>
           </p>
         </Cartao>
-      </div>
 
-      <div class="fachada-contato">
-        <img
-          src="/images/nextage-fachada.png"
-          alt="Fachada da sede da Nextage Corporation"
-          loading="lazy"
-        />
       </div>
     </div>
   </section>
 </LayoutBase>
 
 <style>
+  /* Cabeçalho */
   .cabecalho-secao {
-    margin-bottom: 3rem;
+    margin-bottom: 2rem;
   }
 
   .cabecalho-secao p {
@@ -76,10 +85,28 @@ import { empresa } from '../data/empresa.js';
     color: var(--cor-texto-secundario);
   }
 
+  /* Imagem da fachada */
+  .fachada-contato {
+    width: 100%;
+    margin: 0 auto 2rem;
+    overflow: hidden;
+    border-radius: 16px;
+  }
+
+  .fachada-contato img {
+    display: block;
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  /* Cartões lado a lado */
   .grid-contato {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 2rem;
+    width: 100%;
   }
 
   .grid-contato h2 {
@@ -100,25 +127,15 @@ import { empresa } from '../data/empresa.js';
     margin-bottom: 0;
   }
 
-  .fachada-contato {
-    width: 100%;
-    max-width: 650px;
-    margin: 2rem auto 0;
-    overflow: hidden;
-    border-radius: 16px;
-}
-
-  .fachada-contato img {
-    display: block;
-    width: 100%;
-    height: 280px;
-    object-fit: cover;
-    object-position: center;
-}
-
+  /* Responsividade para celulares */
   @media (max-width: 600px) {
     .fachada-contato img {
-      height: 200px;
+      height: 220px;
+    }
+
+    .grid-contato {
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
   }
-}
 </style>
